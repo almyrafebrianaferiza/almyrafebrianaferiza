@@ -64,7 +64,7 @@ Smart early detection system for chili leaf diseases.
   <a href="https://github.com/almyrafebrianaferiza">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://[www.linkedin.com/](https://acesse.one/linkedinalmyrafebrianaferiza)">
+  <a href="https://https://www.linkedin.com/in/almyra-febriana-feriza/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
